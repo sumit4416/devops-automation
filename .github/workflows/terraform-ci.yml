@@ -56,7 +56,7 @@ jobs:
       - name: Run tfsec
         uses: aquasecurity/tfsec-action@v1.0.3
         with:
-          working_directory: Environment/Dev
+          working_directory: environment/preprod
 
       - name: Terraform Plan
         working-directory: ${{ env.TF_WORKING_DIR }}
@@ -103,7 +103,7 @@ jobs:
       - name: Run tfsec
         uses: aquasecurity/tfsec-action@v1.0.3
         with:
-          working_directory: Environment/Dev
+          working_directory: environment/preprod
 
       - name: Terraform Plan
         working-directory: ${{ env.TF_WORKING_DIR }}
