@@ -1,2 +1,2 @@
 # devops-automation
-DevOps automation with CI/CD, Docker, Terraform, Kubernetes, and cloud deployment
+DevOps automation with CI/CD, Docker, Terraform, Kubernetes, and cloud deploymen

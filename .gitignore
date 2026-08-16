@@ -1,0 +1,4 @@
+# Preprod Terraform
+environments/preprod/.terraform/
+environments/preprod/terraform.tfstate
+environments/preprod/terraform.tfstate.backup

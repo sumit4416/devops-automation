@@ -1,0 +1,6 @@
+variable "rg" {
+  
+}
+variable "ms" {
+  
+}
